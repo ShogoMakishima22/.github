@@ -1,6 +1,6 @@
-## Hi there 👋
+#Hi there 👋
 
-# I've moved 👋
+## I've moved 👋
 
 I'm Venkatesh Pramod Joshi. My GitHub profile and projects are now at:
 
